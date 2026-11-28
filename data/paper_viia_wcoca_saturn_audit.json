@@ -1,0 +1,182 @@
+{
+  "suite": "Paper_VIIA_WCOCA_and_Saturn_Precession_4Gate_Audit",
+  "NATURE_LEVEL_CLOSURE": false,
+  "gate1_benchmarks": {
+    "gate1a_mercury_GR_arcsec_cy": 42.980473072909426,
+    "gate1b_p0_pioneer_formula_verified": true,
+    "gate1b_p1_hooke_lambda_formula_verified": true,
+    "gate1b_p2_harmonic_coca_formula_verified": true,
+    "gate1b_saturn_unscreened_a0_arcsec_cy": 8.086992757413906
+  },
+  "gate2_and_gate3_results": {
+    "coca_dimensionless_masses": {
+      "m_bg": 0.5232099829976795,
+      "m_eff_hat": 2.1205478130938378,
+      "alpha_OCSR": 0.3608439182435161,
+      "C2_harmonic_coeff_D1_m_inv_s_inv2": 3.5212461238712094e-40
+    },
+    "audit_N1_erroneous_mu_bad_disproved": {
+      "lim_s_to_0_mu_bad": 1,
+      "lim_s_to_inf_mu_bad": 1,
+      "lim_s_to_0_W_bad_over_s2": 0.5,
+      "has_deep_MOND_regime": false
+    },
+    "audit_N2_N3_saturn_isolated_summary_D1": {
+      "a0_D1_m_s2": 1.2e-10,
+      "a0_D1_1sigma_total_m_s2": 1.5132745950421556e-11,
+      "s_Sat_mean_orbit": 543312.3715897198,
+      "s_Sat_J2000_osculating": 538161.7710193645,
+      "delta_g_COCA_Sat_mean_m_s2": 7.1676201023507825e-16,
+      "Delta_varpi_dot_Sat_isolated_mean_arcsec_cy": -9.667805944472373e-05,
+      "Delta_varpi_dot_Sat_isolated_J2000_arcsec_cy": -9.7829629725802e-05,
+      "abs_Delta_varpi_dot_Sat_isolated_D1_1sigma_band_arcsec_cy": [
+        7.383210059744733e-05,
+        0.00012259891768267258
+      ],
+      "published_2sigma_bound_arcsec_cy": 0.0013,
+      "note_on_prior_f37_value": "Prior scripts (f37 / TD-III) had sqrt(a^3/GM) instead of sqrt(a^5/GM) for [C_2]=m^{-1}s^{-2}, understating isolated |Delta_varpi_dot_Sat| by a_Sat/(1 m) = 1.43e12. The true isolated dimensional value ~9.7e-5 arcsec/cy (0.097 mas/cy) passes isolated ephemeris bounds (< 1.3 mas/cy 2-sigma) by ~13.4x."
+    },
+    "audit_C29_nonlocal_qumond_EFE_quadrupole_tension": {
+      "benchmark_simple_nu1_eta1p6": {
+        "eta_ext": 1.6,
+        "e_N": 0.9846153846153847,
+        "q_milgrom": -0.16557442428128924,
+        "Q2_s_inv2": 2.834004690394801e-26
+      },
+      "coca_unscreened_gext_1p8e_10": {
+        "eta_ext": 1.5,
+        "e_N": 0.9485862907056235,
+        "q_milgrom": -0.16414641099572433,
+        "Q2_s_inv2": 2.809562531729271e-26
+      },
+      "coca_unscreened_gext_1p9e_10": {
+        "eta_ext": 1.5833333333333333,
+        "e_N": 1.0255487676481585,
+        "q_milgrom": -0.1751865233156996,
+        "Q2_s_inv2": 2.9985272841848894e-26
+      },
+      "coca_unscreened_gext_2p3e_10": {
+        "eta_ext": 1.9166666666666667,
+        "e_N": 1.3457652346903632,
+        "q_milgrom": -0.21708850875345487,
+        "Q2_s_inv2": 3.715729978881938e-26
+      },
+      "Delta_varpi_dot_Sat_EFE_unscreened_mid_arcsec_cy": 0.0041813370114926725,
+      "cassini_hees2014_Q2_obs_s_inv2": 3e-27,
+      "cassini_hees2014_Q2_1sigma_s_inv2": 3e-27,
+      "status": "OPEN_TENSION",
+      "diagnosis": "While isolated inner-core COCA screening suppresses local monopole precession to -9.7e-5 arcsec/cy, an unscreened nonlocal QUMOND Poisson halo around r_M = sqrt(GM_sun/a_0) ~ 7030 AU (where s ~ 1 < m_eff_hat^2 = 4.50) induces a Galactic tidal quadrupole Q_2 = (2.81--3.72)e-26 s^{-2} (+3.9--5.2e-3 arcsec/cy on Saturn), reproducing the Desmond-Hees-Famaey (2024) ~9sigma tension against Cassini Q_2 = (3 +- 3)e-27 s^{-2} (Hees et al. 2014) unless outer-shell (s ~ 1) environmental screening or local clock-readout restriction applies."
+    },
+    "audit_N9_self_acceleration_units": {
+      "k_eff_sun_m_inv": 2.0164287230150088e-15,
+      "a_self_upper_bound_m_s2": 2.698033816570235e-10,
+      "identity_half_meff2_a0_verified": true
+    },
+    "planetary_ledger_isolated_D1": [
+      {
+        "body": "Mercury",
+        "a_AU": 0.38709893,
+        "e": 0.20563069,
+        "g_N_m_s2": 0.03957463047213449,
+        "s_eq_gN_over_a0_D1": 329788587.2677874,
+        "delta_g_COCA_at_a_m_s2": 1.1808402393509591e-18,
+        "precession_arcsec_cy": -3.175801265439158e-08,
+        "abs_precession_mas_cy": 3.1758012654391576e-05,
+        "published_2sigma_bound_arcsec_cy": 0.004,
+        "safety_margin_vs_2sigma": 125952.46571409341,
+        "quadrature_vs_sympy_p2_rel_diff": 1.3157139686625093e-08
+      },
+      {
+        "body": "Venus",
+        "a_AU": 0.72333199,
+        "e": 0.00677323,
+        "g_N_m_s2": 0.011334058891595963,
+        "s_eq_gN_over_a0_D1": 94450490.76329969,
+        "delta_g_COCA_at_a_m_s2": 4.123087377217403e-18,
+        "precession_arcsec_cy": -1.5326831120762316e-07,
+        "abs_precession_mas_cy": 0.00015326831120762317,
+        "published_2sigma_bound_arcsec_cy": 0.0016,
+        "safety_margin_vs_2sigma": 10439.209432095708,
+        "quadrature_vs_sympy_p2_rel_diff": 4.365044985513355e-08
+      },
+      {
+        "body": "Earth",
+        "a_AU": 1.00000011,
+        "e": 0.01671022,
+        "g_N_m_s2": 0.005930082215366673,
+        "s_eq_gN_over_a0_D1": 49417351.794722274,
+        "delta_g_COCA_at_a_m_s2": 7.880382128314205e-18,
+        "precession_arcsec_cy": -3.444157056140682e-07,
+        "abs_precession_mas_cy": 0.0003444157056140682,
+        "published_2sigma_bound_arcsec_cy": 0.0004,
+        "safety_margin_vs_2sigma": 1161.3872232882907,
+        "quadrature_vs_sympy_p2_rel_diff": 8.345220692232826e-08
+      },
+      {
+        "body": "Mars",
+        "a_AU": 1.52366231,
+        "e": 0.09341233,
+        "g_N_m_s2": 0.0025543673859171304,
+        "s_eq_gN_over_a0_D1": 21286394.882642753,
+        "delta_g_COCA_at_a_m_s2": 1.829467081845122e-17,
+        "precession_arcsec_cy": -9.848683296468861e-07,
+        "abs_precession_mas_cy": 0.000984868329646886,
+        "published_2sigma_bound_arcsec_cy": 0.0006,
+        "safety_margin_vs_2sigma": 609.2184934153822,
+        "quadrature_vs_sympy_p2_rel_diff": 1.9577998941901413e-07
+      },
+      {
+        "body": "Jupiter",
+        "a_AU": 5.20336301,
+        "e": 0.04839266,
+        "g_N_m_s2": 0.0002190244303557422,
+        "s_eq_gN_over_a0_D1": 1825203.5862978518,
+        "delta_g_COCA_at_a_m_s2": 2.1336088428727642e-16,
+        "precession_arcsec_cy": -2.1260211784560835e-05,
+        "abs_precession_mas_cy": 0.021260211784560834,
+        "published_2sigma_bound_arcsec_cy": 0.014,
+        "safety_margin_vs_2sigma": 658.5070808262973,
+        "quadrature_vs_sympy_p2_rel_diff": 2.265286590812286e-06
+      },
+      {
+        "body": "Saturn",
+        "a_AU": 9.53707032,
+        "e": 0.0541506,
+        "g_N_m_s2": 6.519748459076638e-05,
+        "s_eq_gN_over_a0_D1": 543312.3715897198,
+        "delta_g_COCA_at_a_m_s2": 7.1676201023507825e-16,
+        "precession_arcsec_cy": -9.667805944472373e-05,
+        "abs_precession_mas_cy": 0.09667805944472373,
+        "published_2sigma_bound_arcsec_cy": 0.0013,
+        "safety_margin_vs_2sigma": 13.446691084477992,
+        "quadrature_vs_sympy_p2_rel_diff": 7.615613049706291e-06
+      },
+      {
+        "body": "Saturn_J2000_osculating",
+        "a_AU": 9.5826,
+        "e": 0.0565,
+        "g_N_m_s2": 6.457941252232373e-05,
+        "s_eq_gN_over_a0_D1": 538161.7710193645,
+        "delta_g_COCA_at_a_m_s2": 7.236219102948672e-16,
+        "precession_arcsec_cy": -9.7829629725802e-05,
+        "abs_precession_mas_cy": 0.09782962972580199,
+        "published_2sigma_bound_arcsec_cy": 0.0013,
+        "safety_margin_vs_2sigma": 13.288407649539867,
+        "quadrature_vs_sympy_p2_rel_diff": 7.690987199912343e-06
+      },
+      {
+        "body": "Neptune",
+        "a_AU": 30.06896348,
+        "e": 0.00858587,
+        "g_N_m_s2": 6.5587925523101766e-06,
+        "s_eq_gN_over_a0_D1": 54656.604602584805,
+        "delta_g_COCA_at_a_m_s2": 7.124629476973433e-15,
+        "precession_arcsec_cy": -0.0017075308966520764,
+        "abs_precession_mas_cy": 1.7075308966520764,
+        "published_2sigma_bound_arcsec_cy": 2.0,
+        "safety_margin_vs_2sigma": 1171.2818807093695,
+        "quadrature_vs_sympy_p2_rel_diff": 7.543510616280516e-05
+      }
+    ]
+  }
+}
